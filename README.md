@@ -309,9 +309,7 @@
 
 
 <!-- WEATHER:START -->
-**23.2°C** (feels like 25.0°C) • ☀️ Clear sky • 💧 65% • 💨 5.7 km/h
-
-*Last updated: December 31, 2026 at 05:31 UTC*
+⚠️ Weather data temporarily unavailable
 <!-- WEATHER:END -->
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
