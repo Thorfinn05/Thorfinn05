@@ -309,7 +309,9 @@
 
 
 <!-- WEATHER:START -->
-⚠️ Weather data temporarily unavailable
+**20.6°C** (feels like 21.4°C) • ☀️ Clear sky • 💧 68% • 💨 7.7 km/h
+
+*Last updated: January 02, 2027 at 05:21 UTC*
 <!-- WEATHER:END -->
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
